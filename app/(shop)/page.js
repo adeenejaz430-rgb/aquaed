@@ -364,21 +364,21 @@ import Typed from 'typed.js';
 const heroSlides = [
    {
     id: 1,
-    image: '/coverpic.jpg',
+    image: '/cover1.jpg',
     title: 'Experience Cutting-Edge Mobile Technology',
     subtitle: 'Smartphones & Accessories for Every Lifestyle',
     description: 'Explore the latest smartphones, premium cases, chargers, and accessories designed to keep you connected and stylish. Quality products, unbeatable prices, and fast delivery for tech enthusiasts and everyday users alike.',
   },
   {
     id: 2,
-    image: '/coverpic2.jpg',
+    image: '/cover2.jpg',
     title: 'Upgrade Your Mobile Experience',
     subtitle: 'Top Accessories & Must-Have Gadgets',
     description: 'From sleek phone cases to high-speed chargers and wireless earbuds, find everything to enhance your mobile experience. Shop smart, stay trendy, and enjoy devices that work seamlessly with your lifestyle.',
   },
   {
     id: 3,
-    image: '/coverpic3.jpg',
+    image: '/cover3.jpg',
     title: 'Innovative Devices for Modern Living',
     subtitle: 'Smartphones, Chargers, & Accessories',
     description: 'Discover a curated collection of mobile phones and accessories built for performance, style, and convenience. Perfect for tech-savvy users looking for reliable products that elevate everyday mobile use.',
