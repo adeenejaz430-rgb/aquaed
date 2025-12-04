@@ -29,7 +29,7 @@ export default function Footer() {
                 height={60} // adjust as needed
                 className="mb-2"
               />
-              <p className="text-orange-400 text-lg">Affordable Prices</p>
+              {/* <p className="text-orange-400 text-lg">Affordable Prices</p> */}
             </div>
 
             {/* Newsletter Form */}
